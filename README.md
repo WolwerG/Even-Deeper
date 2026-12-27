@@ -1,4 +1,4 @@
-Gambarnya nanti
+![alt text](<Screenshot 2026-12-25 215357.png>)
 
 # EVEN DEEPER
 Even Deeper is 2D Roguelite game using Unity, where you need to survive in the cave from food and upcoming enemy.
